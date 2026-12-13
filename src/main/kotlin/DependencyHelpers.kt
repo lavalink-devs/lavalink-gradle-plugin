@@ -18,7 +18,7 @@ fun Project.lavalink(module: String, group: String = "dev.arbjerg.lavalink"): Pr
  */
 fun Project.lavalink(dependency: MinimalExternalModuleDependency): Provider<Dependency> {
     val module = dependency.module
-    return lavalink(module.group, module.name)
+    return lavalink(module.name, module.group)
 }
 
 /**
